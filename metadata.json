@@ -1,0 +1,6 @@
+{
+  "name": "SERPAT · Manual de Auditorías y Cuadro de Mando",
+  "description": "Plataforma interactiva de auditorías internas, gestión documental, planes de mejora y cuadro de mando de SERPAT Servicios de Patología S.A.S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
